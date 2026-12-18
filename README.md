@@ -1,94 +1,61 @@
-# Oi, eu sou o Leonardo Guimarães 👋
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Leonardo Guimarães · Automação, painéis financeiros e sistemas sob medida · Santarém, PA">
+</p>
 
-Faço automações, painéis e sistemas que juntam num lugar só o que a empresa já usa: banco, maquininha, WhatsApp, planilha e o sistema de gestão.
+<p align="center">
+  <a href="https://leonardo.continuss.com"><img src="assets/btn-portfolio.svg" height="40" alt="Portfólio"></a>
+  <a href="https://wa.me/5593991570941"><img src="assets/btn-whatsapp.svg" height="40" alt="WhatsApp"></a>
+  <a href="https://www.instagram.com/lleonardo.guimaraess/"><img src="assets/btn-instagram.svg" height="40" alt="Instagram"></a>
+  <a href="https://www.gestaocelere.com.br"><img src="assets/btn-celere.svg" height="40" alt="Gestão Célere"></a>
+</p>
 
-O dinheiro está no banco. Os clientes estão no WhatsApp. As vendas estão no sistema e as contas numa planilha. Eu ligo essas pontas e mostro numa tela só quanto sobrou, o que não bateu e quem ficou sem resposta.
+<img src="assets/s01.svg" width="100%" alt="01 whoami · Sobre">
+<img src="assets/sobre.svg" width="100%" alt="Faço automações, painéis e sistemas para empresas de qualquer ramo. Eu ligo banco, maquininha, WhatsApp, planilha e sistema e mostro numa tela só quanto sobrou, o que não bateu e quem ficou sem resposta. Agora: sistema financeiro multiempresa. Produto: Gestão Célere. Base: Santarém (PA), atendimento para todo o Brasil.">
 
-📍 Santarém (PA) · atendo empresas de todo o Brasil  
-🌐 [leonardo.continuss.com](https://leonardo.continuss.com) · 📸 [Instagram](https://www.instagram.com/lleonardo.guimaraess/) · 💬 [WhatsApp](https://wa.me/5593991570941)
+<img src="assets/s02.svg" width="100%" alt="02 cat resultados.log · Resultados">
+<img src="assets/resultados.svg" width="100%" alt="R$ 1,5 mi por ano em vendas à vista que o ERP não mostrava · 21 verificações automáticas · 3 portais viram 1 consulta · 172 propostas reunidas num CRM">
 
----
+<img src="assets/s03.svg" width="100%" alt="03 ls projetos/ --no-ar · Projetos">
+<p align="center">
+  <a href="https://www.gestaocelere.com.br"><img src="assets/p-celere.svg" width="49%" alt="Gestão Célere: plataforma de RH (React, Fastify, Prisma, PostgreSQL)"></a>
+  <a href="https://leonardo.continuss.com"><img src="assets/p-oficina.svg" width="49%" alt="Painel financeiro da oficina integrado ao ERP (Node.js, Express, PostgreSQL)"></a>
+  <a href="https://leonardo.continuss.com"><img src="assets/p-credito.svg" width="49%" alt="Central de crédito que consulta várias financeiras de uma vez"></a>
+  <a href="https://leonardo.continuss.com"><img src="assets/p-crm-eng.svg" width="49%" alt="CRM de engenharia com proposta e contrato (Python, Flask, PostgreSQL)"></a>
+  <a href="https://leonardo.continuss.com/portfolio"><img src="assets/p-versa.svg" width="49%" alt="Painel financeiro da Versa Ambiental"></a>
+  <a href="https://leonardo.continuss.com"><img src="assets/p-hotel.svg" width="49%" alt="Painel financeiro do hotel"></a>
+  <a href="https://leonardo.continuss.com"><img src="assets/p-corretor.svg" width="49%" alt="CRM do corretor com tour 360° (Next.js, Prisma, PostgreSQL)"></a>
+  <a href="https://leonardo.continuss.com"><img src="assets/p-migracao.svg" width="49%" alt="Migração do sistema de uma consultoria (React, tRPC, Drizzle, MySQL)"></a>
+</p>
 
-## Projetos
+<p align="center"><sub>Também no ar: 10 sites e landing pages (consultorias, fotografia, eventos e cursos), automação de inscrição e cobrança com Asaas e painel integrado ao Conta Azul.<br>🔒 O código dos clientes fica em repositórios privados, no nome de cada empresa.</sub></p>
 
-São sistemas reais, em uso por clientes. Os códigos ficam em repositórios privados, porque são das empresas. **As telas abaixo mostram dados fictícios** no lugar dos dados dos clientes.
+<img src="assets/s04.svg" width="100%" alt="04 git checkout em-construcao · Em construção">
+<p align="center">
+  <img src="assets/p-financeiro.svg" width="49%" alt="Sistema financeiro multiempresa (React, Fastify, PostgreSQL)">
+  <img src="assets/p-clinica.svg" width="49%" alt="Sistema da clínica de estética com triagem no WhatsApp">
+  <img src="assets/p-radar.svg" width="49%" alt="Radar: inteligência de tendências com IA (Next.js, Claude API)">
+  <img src="assets/p-verbum.svg" width="49%" alt="Verbum: treino de inglês frase por frase (React, Vite)">
+</p>
 
-### 🔧 Oficina mecânica e autopeças: painel financeiro a partir do ERP
+<img src="assets/s05.svg" width="100%" alt="05 open telas/ --dados-ficticios · Telas">
+<p align="center">
+  <img src="assets/oficina-1.jpg" width="49%" alt="Painel financeiro da oficina, com dados fictícios">
+  <img src="assets/versa-visao-geral.jpg" width="49%" alt="Painel financeiro da Versa, com dados fictícios">
+  <img src="assets/credito-1.jpg" width="49%" alt="Central de crédito, com dados fictícios">
+  <img src="assets/crm-1.jpg" width="49%" alt="Funil do CRM de engenharia, com dados fictícios">
+  <img src="assets/hotel-1.jpg" width="49%" alt="Lançamentos do painel do hotel, com dados fictícios">
+  <img src="assets/clinica-1.jpg" width="49%" alt="Tela do dia da clínica, com dados de demonstração">
+</p>
+<p align="center"><sub>Telas reais dos sistemas, com dados fictícios no lugar dos dados dos clientes.</sub></p>
 
-**Como estava:** o ERP não mostrava a venda à vista, e duas empresas do mesmo dono se misturavam nos números. Nos relatórios, as duas pareciam dar prejuízo todo ano.  
-**O que eu fiz:** um painel que lê o livro caixa do próprio ERP, separa as duas empresas e se confere sozinho com **21 verificações automáticas**. As contas a pagar e a receber se atualizam a cada 15 minutos.  
-**Resultado:** cerca de **R$ 1,5 milhão por ano** em vendas à vista que o ERP não mostrava passaram a aparecer, com a DRE de cada empresa separada.
+<img src="assets/s06.svg" width="100%" alt="06 cat stack.json · Tecnologias">
+<img src="assets/stack.svg" width="100%" alt="TypeScript, JavaScript, Python, SQL · React, Next.js, Vite, Tailwind · Node.js, Fastify, Express, tRPC, Flask, Prisma, Drizzle, PostgreSQL, MySQL · Integrações com ERP, Conta Azul, Asaas, Google Sheets e financeiras · Docker, Railway, GitHub Actions">
 
-<img src="assets/oficina-1.jpg" alt="Painel financeiro da oficina, com dados fictícios" width="100%">
+<img src="assets/s07.svg" width="100%" alt="07 git log --stat --all · Atividade">
+<img src="assets/atividade.svg" width="100%" alt="829 commits, 827 no último ano, 31 repositórios e mapa de commits do último ano">
 
-### 🏨 Hotel: comprovantes do WhatsApp lançados sozinhos
+<br>
 
-**Como estava:** a equipe mandava os comprovantes de Pix e cartão no grupo do WhatsApp, e alguém passava tudo para a planilha depois, um por um.  
-**O que eu fiz:** os comprovantes que chegam no grupo entram sozinhos numa planilha de rascunho.  
-**Resultado:** o gestor só confere e corrige, e a automação aprende com as correções. Nada entra no caixa sem alguém aprovar.
-
-<img src="assets/hotel-1.jpg" alt="Painel do hotel com os lançamentos, com dados fictícios" width="100%">
-
-### 💳 Loja com crediário: central de crédito
-
-**Como estava:** para cada compra parcelada, o vendedor digitava os mesmos dados do cliente no portal de cada financeira, uma depois da outra.  
-**O que eu fiz:** uma tela única ligada às APIs oficiais das financeiras. O vendedor digita os dados uma vez e o sistema consulta todas ao mesmo tempo.  
-**Resultado:** **3 portais viraram 1 consulta**, com as respostas lado a lado e as parcelas prontas para mostrar ao cliente.
-
-<img src="assets/credito-1.jpg" alt="Central de crédito consultando várias financeiras, com dados fictícios" width="100%">
-
-### 📐 Empresa de engenharia: CRM com proposta e contrato
-
-**Como estava:** as propostas antigas estavam espalhadas, e cada proposta nova era montada à mão.  
-**O que eu fiz:** um CRM com funil de vendas em que a proposta e o contrato saem de dentro do sistema, com o CNPJ preenchido sozinho e acompanhamento por vendedor.  
-**Resultado:** **172 propostas antigas** reunidas num lugar só. A próxima proposta não começa do zero.
-
-<img src="assets/crm-1.jpg" alt="Funil de vendas do CRM, com dados fictícios" width="100%">
-
-### 🌿 Versa Ambiental: painel financeiro
-
-**Como estava:** receita, custos, folha, impostos e dívidas ficavam em planilhas separadas, e cada fechamento era montado à mão.  
-**O que eu fiz:** um painel que lê as planilhas da empresa e junta tudo numa tela, com filtro por mês, DRE, folha e cronograma de quitação das dívidas.  
-**Resultado:** o fechamento passou a se atualizar sozinho, de hora em hora.
-
-<img src="assets/versa-visao-geral.jpg" alt="Visão geral do painel financeiro, com dados fictícios" width="100%">
-
-### 💆 Clínica de estética: do anúncio ao atendimento *(em implantação)*
-
-**Como estava:** quem chegava pelo anúncio caía no WhatsApp da recepção, no meio das outras conversas.  
-**O que estou fazendo:** uma triagem no WhatsApp pergunta o nome e o procedimento e entrega a ficha pronta para a equipe. Cada contato entra num sistema que avisa quem precisa de retorno e quando, com o financeiro junto.
-
-<img src="assets/clinica-1.jpg" alt="Tela do dia na clínica, com dados de demonstração" width="100%">
-
-### Outros trabalhos
-
-- **[Gestão Célere](https://www.gestaocelere.com.br):** produto próprio. Sistema de RH com departamento pessoal, ponto, folha, férias e contratação numa plataforma só. No ar desde 07/11/2026, com cadastro e cobrança no cartão.
-- **Migração de plataforma:** tirei o sistema de uma consultoria de uma plataforma que a prendia e deixei tudo no nome dela.
-- **App para corretor de imóveis:** mostra os imóveis com tour virtual em 360°.
-
----
-
-## Como eu trabalho
-
-- **Você não troca o que já usa.** Eu leio o que já existe e ligo uma coisa na outra.
-- **Tudo fica no nome da empresa.** Sistema, dados, domínio e número de WhatsApp ficam em contas do cliente.
-- **Nada roda sozinho sem conferência.** A primeira versão é sempre uma planilha ou um relatório para revisar.
-- **Eu nunca peço senha de banco.** O cliente baixa o extrato e me manda.
-
-## Ferramentas
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
-![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
-
----
-
-Tem uma empresa em que a informação está espalhada? [Me chama no WhatsApp](https://wa.me/5593991570941). Eu te mostro por onde começar.
+<p align="center">
+  <a href="https://wa.me/5593991570941"><img src="assets/rodape.svg" width="100%" alt="Sua empresa já tem as respostas. Elas só estão espalhadas. Me chama no WhatsApp."></a>
+</p>
